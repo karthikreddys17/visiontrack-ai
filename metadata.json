@@ -1,0 +1,6 @@
+{
+  "name": "VisionTrack AI",
+  "description": "Real-time multi-object detection and Kalman/Deep SORT tracking platform with interactive traffic simulation, live webcam inference, and production OpenCV + YOLOv11 reference code.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
